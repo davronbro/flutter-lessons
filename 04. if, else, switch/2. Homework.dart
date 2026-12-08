@@ -86,9 +86,9 @@ void task2() {
   
   if (total < 50000){
     fee = 15000;
-  }else if (total == 50000 || total <= 99999){
+  }else if (total <= 99999){
     fee = 10000;
-  }else if(total >= 100000){
+  }else{
     fee = 0;
   }
 
@@ -169,7 +169,7 @@ void task4() {
   int total = 85000;
   int cartitems = 0;
 
-  String label1 = cartitems == 0 ? 'Cart is empty' : '$cartitems itmes';
+  String label1 = cartitems == 0 ? 'Cart is empty' : '$cartitems items';
   
   String label2 = total >= 100000 ? 'Free delivery' : 'Delivery: 15000';
 
