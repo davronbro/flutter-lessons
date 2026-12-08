@@ -39,7 +39,7 @@ void task1() {
   int total = 35000;
   int minOrder = 50000;
 
-  if (total >= 50000){
+  if (total >= minOrder){
     print('Order accepted');
   }else{
     print('You need to add ${minOrder-total} more');
@@ -169,12 +169,7 @@ void task4() {
   int total = 85000;
   int cartitems = 0;
 
-  String label1;
-  if (cartitems == 0){
-    label1 = 'Cart is empty';
-  }else{
-    label1 = '$cartitems itmes';
-  }
+  String label1 = cartitems == 0 ? 'Cart is empty' : '$cartitems itmes';
   
   String label2 = total >= 100000 ? 'Free delivery' : 'Delivery: 15000';
 
@@ -207,7 +202,7 @@ void task4() {
     'lost'        ->   Unknown status
     'Cooking'     ->   ?   (capital C)
 
-  LAST STEP: for 'Cooking', write a // comment with what printed and WHY.
+  Last thing to do: Change status to 'Cooking' (capital C), run it, and add a // comment: what printed, and why.
 */
 
 void task5() {
@@ -226,5 +221,7 @@ void task5() {
     default:
     print('Unknown status');
   }
+
+ // Changed status for 'Cooking' and termient gave me - Unknown status due to I do not have this status on my list.
 
 }
